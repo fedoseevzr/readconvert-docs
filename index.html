@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Руководство пользователя мобильного приложения ReadConvert">
+  <title>ReadConvert — документация</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/themes/vue.css">
+  <style>
+    :root {
+      --theme-color: #0e63ff;
+      --surface: #fdfdfd;
+      --text: #333333;
+    }
+    body {
+      background: var(--surface);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .markdown-section {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    .markdown-section h1,
+    .markdown-section h2 {
+      color: #222222;
+    }
+    .markdown-section a {
+      color: #0e63ff;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .markdown-section a:hover {
+      text-decoration-thickness: 2px;
+    }
+    .markdown-section a:focus-visible {
+      outline: 2px solid #0e63ff;
+      outline-offset: 3px;
+    }
+    .markdown-section img {
+      max-width: 100%;
+      height: auto;
+    }
+    .app-name {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    window.$docsify = {
+      homepage: 'README.md',
+      loadSidebar: false,
+      hideSidebar: true,
+      auto2top: true
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/docsify.min.js"></script>
+</body>
+</html>
